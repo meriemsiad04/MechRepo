@@ -1,6 +1,6 @@
 # Inside the Black Box: Mechanistic Interpretability presentation
 
-A full-screen, keyboard-driven presentation (23 slides) that opens with a zoom into the "black box" and covers: Part 1 mechanistic interpretability, Part 2 polysemantic neurons and superposition, Part 3 sparse autoencoders, Part 4 AI alignment.
+A full-screen, keyboard-driven presentation (25 slides) that opens with a zoom into the "black box" and covers: Part 1 mechanistic interpretability, Part 2 polysemantic neurons and superposition, Part 3 sparse autoencoders, Part 4 AI alignment.
 
 It is a single static file (`index.html`): plain HTML, CSS and JavaScript, no build step and no dependencies. The only external resource is Google Fonts, loaded by the browser.
 

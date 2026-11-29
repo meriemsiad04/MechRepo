@@ -318,6 +318,64 @@ svg text{font-family:var(--body);fill:var(--ink)}
   <div class="hint" id="toy-hint" style="top:940px;color:var(--act);animation:none" data-in="0" data-fx="fade">Click a neuron</div>
 </section>
 
+<!-- 6b CIRCUITS -->
+<section class="slide s6b" data-chap="1" data-steps="3" data-legend="0">
+  <div class="eyebrow">01 · Mechanistic interpretability</div>
+  <h2 class="title">Circuits: parts working together</h2>
+  <svg class="gfx" viewBox="0 0 1920 1080">
+    <g data-in="0" data-fx="fade"><text x="128" y="318" font-size="30" font-weight="700" letter-spacing="6" fill="#22d3ee">OUR TOY NETWORK</text></g>
+    <g data-in="0">
+      <rect x="128" y="360" width="300" height="90" rx="28" fill="#0d1538" stroke="#a78bfa" stroke-width="4"/><text x="278.0" y="418.3" text-anchor="middle" font-size="38" font-weight="700" font-family="Space Grotesk">ears</text><rect x="128" y="470" width="300" height="90" rx="28" fill="#0d1538" stroke="#a78bfa" stroke-width="4"/><text x="278.0" y="528.3" text-anchor="middle" font-size="38" font-weight="700" font-family="Space Grotesk">eyes</text><rect x="128" y="580" width="300" height="90" rx="28" fill="#0d1538" stroke="#a78bfa" stroke-width="4"/><text x="278.0" y="638.3" text-anchor="middle" font-size="38" font-weight="700" font-family="Space Grotesk">fur</text>
+      <line x1="430" y1="405" x2="700" y2="500" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/><line x1="430" y1="515" x2="700" y2="515" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/><line x1="430" y1="625" x2="700" y2="530" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/>
+      <rect x="704" y="445" width="420" height="140" rx="28" fill="#0d1538" stroke="#22d3ee" stroke-width="4"/><text x="914.0" y="511.0" text-anchor="middle" font-size="56" font-weight="700" font-family="Space Grotesk">h1</text><text x="914.0" y="553.0" text-anchor="middle" font-size="26" font-weight="500" fill="#93a1cc">cat detector</text>
+    </g>
+    <g data-in="1"><line x1="1126" y1="515" x2="1380" y2="515" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/><rect x="1384" y="445" width="330" height="140" rx="28" fill="#0d1538" stroke="#fbbf24" stroke-width="4"/><text x="1549.0" y="511.0" text-anchor="middle" font-size="50" font-weight="700" font-family="Space Grotesk">“cat”</text><text x="1549.0" y="553.0" text-anchor="middle" font-size="26" font-weight="500" fill="#93a1cc">score 8.5</text></g>
+    <g data-in="1" data-fx="fade"><text x="960" y="760" text-anchor="middle" font-size="38" font-weight="600" fill="#93a1cc">Features feed a neuron, the neuron feeds the answer: <tspan fill="#fff" font-weight="700">a circuit</tspan></text></g>
+    <g data-in="2" data-fx="fade"><text x="128" y="840" font-size="30" font-weight="700" letter-spacing="6" fill="#22d3ee">THE SAME IDEA IN GPT-2 SMALL</text></g>
+    <g data-in="2">
+      <rect x="128" y="870" width="420" height="110" rx="28" fill="#0d1538" stroke="#4f86ff" stroke-width="4"/><text x="338.0" y="921.0" text-anchor="middle" font-size="34" font-weight="700" font-family="Space Grotesk">Duplicate-token</text><text x="338.0" y="963.0" text-anchor="middle" font-size="26" font-weight="500" fill="#93a1cc">notices “John” twice</text><line x1="552" y1="925" x2="700" y2="925" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/>
+      <rect x="704" y="870" width="420" height="110" rx="28" fill="#0d1538" stroke="#a78bfa" stroke-width="4"/><text x="914.0" y="921.0" text-anchor="middle" font-size="34" font-weight="700" font-family="Space Grotesk">S-inhibition</text><text x="914.0" y="963.0" text-anchor="middle" font-size="26" font-weight="500" fill="#93a1cc">blocks “John”</text><line x1="1128" y1="925" x2="1276" y2="925" stroke="#4f86ff" stroke-width="5" marker-end="url(#arrb)" class="dashflow"/>
+      <rect x="1280" y="870" width="420" height="110" rx="28" fill="#0d1538" stroke="#22d3ee" stroke-width="4"/><text x="1490.0" y="921.0" text-anchor="middle" font-size="34" font-weight="700" font-family="Space Grotesk">Name mover</text><text x="1490.0" y="963.0" text-anchor="middle" font-size="26" font-weight="500" fill="#93a1cc">copies “Mary”</text>
+    </g>
+  </svg>
+</section>
+
+<!-- 6c SCALING -->
+<section class="slide s6c" data-chap="1" data-steps="4" data-legend="0">
+  <div class="eyebrow">01 · Mechanistic interpretability</div>
+  <h2 class="title">Scaling up: same loop, bigger search</h2>
+  <svg class="gfx" viewBox="0 0 1920 1080">
+    <g data-in="0" data-fx="fade">
+      <text x="528" y="370" text-anchor="middle" font-size="40" font-weight="700" font-family="Space Grotesk" fill="#93a1cc">TOY NETWORK</text>
+      <text x="1390" y="370" text-anchor="middle" font-size="40" font-weight="700" font-family="Space Grotesk" fill="#22d3ee">GPT-2 SMALL</text>
+      <text x="528" y="405" text-anchor="middle" font-size="24" fill="#93a1cc">3 neurons, checked by hand</text>
+      <text x="1390" y="405" text-anchor="middle" font-size="24" fill="#93a1cc">144 attention heads · about 26 in the circuit, in 7 classes</text>
+    </g>
+    <g data-in="1">
+      <text x="128" y="450" font-size="26" font-weight="700" letter-spacing="5" fill="#22d3ee">STEP 1 · IDENTIFY</text>
+      <rect x="128" y="468" width="800" height="110" rx="24" fill="#0d1538" stroke="#22336b" stroke-width="3"/>
+      <text x="528" y="521" text-anchor="middle" font-size="29" font-weight="600">Record 3 neurons</text><text x="528" y="557" text-anchor="middle" font-size="29" font-weight="600">on 4 images</text>
+      <rect x="990" y="468" width="800" height="110" rx="24" fill="#0d1538" stroke="#22d3ee" stroke-width="3"/>
+      <text x="1390" y="521" text-anchor="middle" font-size="29" font-weight="600">Compare clean and corrupted prompts</text><text x="1390" y="557" text-anchor="middle" font-size="29" font-weight="600">across 144 heads</text>
+    </g>
+    <g data-in="2">
+      <text x="128" y="640" font-size="26" font-weight="700" letter-spacing="5" fill="#4f86ff">STEP 2 · TRACE</text>
+      <rect x="128" y="658" width="800" height="110" rx="24" fill="#0d1538" stroke="#22336b" stroke-width="3"/>
+      <text x="528" y="711" text-anchor="middle" font-size="29" font-weight="600">Read the weights,</text><text x="528" y="747" text-anchor="middle" font-size="29" font-weight="600">multiply along paths</text>
+      <rect x="990" y="658" width="800" height="110" rx="24" fill="#0d1538" stroke="#4f86ff" stroke-width="3"/>
+      <text x="1390" y="711" text-anchor="middle" font-size="29" font-weight="600">Follow head-to-head paths</text><text x="1390" y="747" text-anchor="middle" font-size="29" font-weight="600">through the residual stream</text>
+    </g>
+    <g data-in="3">
+      <text x="128" y="830" font-size="26" font-weight="700" letter-spacing="5" fill="#fbbf24">STEP 3 · VERIFY</text>
+      <rect x="128" y="848" width="800" height="110" rx="24" fill="#0d1538" stroke="#22336b" stroke-width="3"/>
+      <text x="528" y="901" text-anchor="middle" font-size="29" font-weight="600">Switch a neuron off,</text><text x="528" y="937" text-anchor="middle" font-size="29" font-weight="600">copy one into another run</text>
+      <rect x="990" y="848" width="800" height="110" rx="24" fill="#0d1538" stroke="#fbbf24" stroke-width="3"/>
+      <text x="1390" y="901" text-anchor="middle" font-size="29" font-weight="600">Ablate or patch heads, and watch for</text><text x="1390" y="937" text-anchor="middle" font-size="29" font-weight="600">backup heads that hide the effect</text>
+    </g>
+    <g data-in="4" data-fx="fade"><text x="128" y="1020" font-size="30" font-weight="600" fill="#93a1cc">“This head looks relevant” is only a hypothesis until it is traced and tested.</text></g>
+  </svg>
+</section>
+
 <!-- 7 PART 2 -->
 <section class="slide part" data-chap="2" data-steps="1" data-legend="0">
   <div class="pnum" style="-webkit-text-stroke-color:#fb7185">02</div>
